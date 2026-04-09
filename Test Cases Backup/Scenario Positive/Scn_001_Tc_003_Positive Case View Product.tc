@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Pengetesan Login</description>
+   <name>Scn_001_Tc_003_Positive Case View Product</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>12e35b32-36e0-4008-b704-7efa7649eae0</testCaseGuid>
+</TestCaseEntity>

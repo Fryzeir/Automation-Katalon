@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Scn_001_TC_001_Negative Case Already Register Account</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c0f4d49d-4953-45f6-a381-60c8d7c4b1d0</testCaseGuid>
+</TestCaseEntity>

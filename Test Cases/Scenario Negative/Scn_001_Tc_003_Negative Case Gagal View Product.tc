@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Pengetesan gagal view product yang di inginkan</description>
+   <name>Scn_001_Tc_003_Negative Case Gagal View Product</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9e6c1a44-578d-4c1a-bf20-b54189082f94</testCaseGuid>
+</TestCaseEntity>

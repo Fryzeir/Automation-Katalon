@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Pengetesan button view basket</description>
+   <name>Scn_001_Tc_005_Negative Case View Basket</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a34a5355-43a4-4ffb-bff4-29e623efe008</testCaseGuid>
+</TestCaseEntity>

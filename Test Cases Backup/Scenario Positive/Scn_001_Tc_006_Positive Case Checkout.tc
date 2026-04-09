@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Pengetesan Login</description>
+   <name>Scn_001_Tc_006_Positive Case Checkout</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f9f84d5d-42f5-4a46-9661-31163f785c9f</testCaseGuid>
+</TestCaseEntity>
