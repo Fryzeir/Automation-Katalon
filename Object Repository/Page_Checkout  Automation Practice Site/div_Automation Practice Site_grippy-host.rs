@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_Automation Practice Site_grippy-host</name>
+   <tag></tag>
+   <elementGuidId>22230abb-7880-430c-b5f9-669606787ee6</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>div.grippy-host</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//ins[2]/div</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>93c514f6-dfad-4a38-8efa-1ad5a756252e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>grippy-host</value>
+      <webElementGuid>97119f4c-c375-4345-a6f2-456488d3bfc9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[@class=&quot;js csstransitions&quot;]/body[@class=&quot;page-template-default page page-id-35 logged-in woocommerce-checkout woocommerce-page template-themify-ultra template-themify-ultra-1-5-0 skin-default webkit not-ie default_width sidebar-none no-home no-touch header-top-bar fixed-header footer-block default tagline-off rss-off filter-hover-none filter-featured-only masonry-enabled sidemenu-active builder-parallax-scrolling-active animation-on page-loaded themify_lightbox_loaded fixed-header-on&quot;]/ins[@class=&quot;adsbygoogle adsbygoogle-noablate&quot;]/div[@class=&quot;grippy-host&quot;]</value>
+      <webElementGuid>7d9ba556-f4db-4471-972f-fffc569d966b</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//ins[2]/div</value>
+      <webElementGuid>23b7ae4f-eba0-45ba-93a5-7dcfc4814d4f</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

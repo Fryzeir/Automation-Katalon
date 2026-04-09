@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Pengetesan Login</description>
+   <name>Scn_001_Tc_004_Negative Case Add to Basket</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>24255dab-b0e5-48cb-8bfb-d74e950360a6</testCaseGuid>
+</TestCaseEntity>

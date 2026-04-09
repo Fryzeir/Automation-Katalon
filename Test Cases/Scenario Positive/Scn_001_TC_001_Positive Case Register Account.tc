@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Scn_001_TC_001_Positive Case Register Account</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>269072b1-0e25-4a86-b752-e4ab8474ac0c</testCaseGuid>
+</TestCaseEntity>
